@@ -1,0 +1,164 @@
+/**
+ * FICHIER INSTRUCTIONS - ÉTAPES POUR EXÉCUTER LE PROJET
+ * ======================================================
+ */
+
+/**
+ * AVANT DE COMMENCER:
+ * - Assurez-vous que Node.js est installé (https://nodejs.org/)
+ * - Vérifiez: node --version et npm --version dans votre terminal
+ */
+
+/**
+ * ÉTAPE 1: INSTALLATION DES DÉPENDANCES
+ * ====================================
+ * 
+ * Ouvrez un terminal dans le dossier du projet et exécutez:
+ * 
+ * npm install
+ * 
+ * Cela téléchargera et installera:
+ * - React
+ * - Next.js
+ * - TypeScript
+ * - Et autres dépendances nécessaires
+ * 
+ * Temps estimé: 2-5 minutes (dépend de votre connexion)
+ */
+
+/**
+ * ÉTAPE 2: DÉMARRER LE SERVEUR DE DÉVELOPPEMENT
+ * ==============================================
+ * 
+ * Exécutez dans le terminal:
+ * 
+ * npm run dev
+ * 
+ * Vous verrez un message comme:
+ * ▲ Next.js 14.0.0
+ * - Local:        http://localhost:3000
+ * - Ready in 1234ms
+ */
+
+/**
+ * ÉTAPE 3: OUVRIR DANS LE NAVIGATEUR
+ * ==================================
+ * 
+ * Allez à l'URL: http://localhost:3000
+ * 
+ * Vous verrez la page avec:
+ * - Header coloré
+ * - Section intro
+ * - Formulaire pour modifier le nom
+ * - Les deux composants côte à côte
+ * - Section explications
+ * - Footer
+ */
+
+/**
+ * ÉTAPE 4: INTERAGIR AVEC LES COMPOSANTS
+ * ======================================
+ * 
+ * Composant Greeting:
+ * - Modifiez le nom dans le formulaire
+ * - Le salutation se met à jour en temps réel
+ * 
+ * Composant Counter:
+ * - Cliquez sur le bouton "Incrémenter"
+ * - Le compteur augmente
+ * - Vous verrez une animation
+ */
+
+/**
+ * ÉTAPE 5: MODIFIER LE CODE
+ * ========================
+ * 
+ * Tous les changements sont recompilés automatiquement:
+ * 
+ * - Modifiez un fichier TypeScript
+ * - Le navigateur se met à jour automatiquement
+ * - Pas besoin de redémarrer
+ * 
+ * Fichiers à explorer:
+ * - components/Greeting.tsx - Composant fonctionnel
+ * - components/Counter.tsx - Composant de classe
+ * - app/page.tsx - Page principale
+ * - styles/globals.css - Styles
+ */
+
+/**
+ * ÉTAPE 6: COMPILER POUR LA PRODUCTION
+ * ===================================
+ * 
+ * Pour créer une version optimisée:
+ * 
+ * npm run build
+ * 
+ * Puis pour exécuter la version production:
+ * 
+ * npm start
+ * 
+ * Cela crée un dossier .next/ avec les fichiers optimisés
+ */
+
+/**
+ * DÉPANNAGE
+ * =========
+ * 
+ * Si vous avez une erreur "Port 3000 en utilisation":
+ * - Modifiez le port: npm run dev -- -p 3001
+ * 
+ * Si Node.js n'est pas installé:
+ * - Téléchargez depuis https://nodejs.org/
+ * - Installez la version LTS
+ * 
+ * Si npm install échoue:
+ * - Supprimez node_modules et package-lock.json
+ * - Réexécutez npm install
+ * 
+ * Si les changements ne s'appliquent pas:
+ * - Arrêtez le serveur (Ctrl+C)
+ * - Redémarrez avec npm run dev
+ */
+
+/**
+ * STRUCTURE DES FICHIERS CRÉÉS
+ * ===========================
+ * 
+ * typscript 2/
+ * ├── app/                    # Dossier de l'application Next.js
+ * │   ├── page.tsx           # Page principale (route /)
+ * │   └── layout.tsx         # Layout HTML principal
+ * │
+ * ├── components/            # Composants réutilisables
+ * │   ├── Greeting.tsx       # Code 01: Composant fonctionnel
+ * │   └── Counter.tsx        # Code 02: Composant de classe
+ * │
+ * ├── styles/                # Fichiers de styles
+ * │   └── globals.css        # Styles globaux & CSS complète
+ * │
+ * ├── package.json           # Dépendances du projet
+ * ├── tsconfig.json          # Configuration TypeScript
+ * ├── next.config.ts         # Configuration Next.js
+ * ├── .gitignore             # Fichiers à ignorer en Git
+ * ├── README.md              # Documentation du projet
+ * └── INSTRUCTIONS.js        # Ce fichier
+ */
+
+/**
+ * RÉSUMÉ
+ * ======
+ * 
+ * Commandes essentielles:
+ * 1. npm install           -> Installer les dépendances
+ * 2. npm run dev          -> Démarrer le serveur de développement
+ * 3. npm run build        -> Compiler pour la production
+ * 4. npm start            -> Exécuter la version production
+ * 5. npm run lint         -> Vérifier la qualité du code
+ * 
+ * URL d'accès:
+ * - Développement: http://localhost:3000
+ * - Production: Dépend de votre déploiement
+ */
+
+export {};
